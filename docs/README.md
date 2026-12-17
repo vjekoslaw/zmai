@@ -33,4 +33,4 @@ Review the data each tool can return before enabling it. Technical table permiss
 - [ZMAJ classic walkthrough · 15 slides (PDF)](ZMAJ.pdf) covers the original Dragon interface, multiple queries, inline ABAP and the Report Wizard.
 - [AI integration in SAP · 11 slides (PDF)](SAP-AI.pdf) covers ALV analysis, technical investigation, the deployment model and operational controls.
 
-For a demo or to discuss compatibility with your SAP release, [contact Vjekoslav Begović](https://vjekoslav.info/).
+For a demo or to discuss compatibility with your SAP release, [contact me](https://vjekoslav.info/).
