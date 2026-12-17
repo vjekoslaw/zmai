@@ -2,7 +2,7 @@
 
 **From Open SQL to agentic AI in SAP GUI**
 
-ZMAI brings together four ABAP tools by [Vjekoslav Begović](https://vjekoslav.info/). Write a query, explore an ALV report, investigate a custom program or schedule a check to run before the working day starts.
+ZMAI brings together four ABAP tools. Write a query, explore an ALV report, investigate a custom program or schedule a check to run before the working day starts.
 
 | What do you want to do? | Start here |
 | --- | --- |
@@ -33,4 +33,4 @@ ABAP runs the tools in SAP. The configured model receives the question, selected
 
 ## Access and demos
 
-This public catalogue contains product guides, screenshots and presentations. The ABAP source repositories are private. For a walkthrough or evaluation, [contact Vjekoslav Begović](https://vjekoslav.info/) with the product you want to try and the SAP task you have in mind.
+This public catalogue contains product guides, screenshots and presentations. The ABAP source repositories are private. For a walkthrough or evaluation, [contact me](https://vjekoslav.info/) with the product you want to try and the SAP task you have in mind.
