@@ -31,6 +31,8 @@ Analyze existing ALV data using natural language. Sort, filter, group, calculate
 
 Investigate SAP data, ABAP source code, configuration and technical problems using an AI agent with SAP tools.
 
+[![ZRINKO investigating the ZALVY application with ABAP source and Data Dictionary lookups](zrinko/investigation.png)](zrinko/)
+
 ### [ZRINKA – Proactive monitoring](zrinka/)
 
 Schedule recurring investigations, monitor SAP systems and review results and notifications.
