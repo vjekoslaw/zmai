@@ -1,10 +1,10 @@
 [ZMAI](../) / ZRINKA
 
-# ZRINKA · Proactive SAP monitoring
+# ZRINKA · Proactive SAP assistant
 
 *Your SAP system doesn't sleep. Neither does Zrinka.*
 
-Schedule recurring SAP investigations and business analyses in plain language. Review findings, retain useful knowledge and notify the responsible team when attention is needed.
+ZRINKA is a framework for defining and periodically executing AI tasks within SAP. Define the task in natural language, choose an execution frequency and let ZRINKO's tools perform the investigation. Review findings, retain useful knowledge and notify the responsible team when attention is needed.
 
 ![ZRINKA cockpit: monitoring plan, approval queue, task configuration and background job analysis](cockpit.webp)
 
@@ -34,7 +34,25 @@ The administrator decides whether to approve and activate a proposal. ZRINKA doe
 
 ## Not just SAP Basis
 
-ZRINKA is not limited to system administration. Schedule business-oriented checks on SAP data: sales volumes, order intake, interface traffic, booking statistics or other operational indicators.
+ZRINKA is not limited to system administration. Anything ZRINKO can investigate can become a recurring ZRINKA task, within the available tools and authorizations.
+
+Examples:
+
+- Send a daily sales summary by company code and product group.
+- Identify customers whose monthly purchasing volume has decreased by more than 30%.
+- Identify materials with declining stock levels and increasing demand.
+- Compare actual production quantities with planned quantities.
+- Identify deliveries that have not been invoiced within three days.
+
+### A real business analysis in a demo SAP system
+
+ZRINKA compared the most recent seven calendar days of recorded flight bookings (SBOOK, booking date) (26 November–2 December 2026) with the preceding seven days (19–25 November 2026). It examined bookings, cancellations and non-cancelled booking values per airline and currency.
+
+![ZRINKA sales analysis: task run history and findings by airline](sales-analysis.png)
+
+The demo run found that non-cancelled bookings fell from 14,421 to 8,709 (−39.6%) and their EUR value fell from €4.43 million to €2.72 million (−38.7%). All eight airlines exceeded the configured booking-volume (15%) and EUR-value (20%) decline thresholds. None exceeded the cancellation-rate increase threshold of five percentage points.
+
+**Finding: Issue.** The report also noted that the latest recorded booking date was 2 December 2026, 20 days before the check. The result establishes a decline in recorded bookings, not necessarily a decline in actual demand.
 
 ### Example task: Weekly inbound order volume
 
@@ -61,4 +79,4 @@ Each run records its technical execution status separately from its finding: **I
 
 ZRINKA ships with ZRINKO. A periodic SAP background job picks up due, active and approved tasks. The job user's authorizations determine which evidence is available.
 
-[Explore ZRINKO](../zrinko/) · [Deployment and controls](../docs/) · [Request a demo](https://vjekoslav.info/)
+[Explore ZRINKO](../zrinko/) · [AI tools for SAP (PDF)](../docs/SAP-AI.pdf) · [Deployment and controls](../docs/) · [Request a demo](https://vjekoslav.info/)

@@ -31,6 +31,6 @@ Review the data each tool can return before enabling it. Technical table permiss
 ## Selected presentation slides
 
 - [ZMAJ – The SQL Workbench for SAP · 28 slides (PDF)](ZMAJ.pdf) covers the current SQL and ABAP workbench, modern ABAP SQL, data maintenance, query assistance, Native SQL, interactive ABAP execution and the Report Generator.
-- [AI integration in SAP · 11 slides (PDF)](SAP-AI.pdf) covers ALV analysis, technical investigation, the deployment model and operational controls.
+- [AI Tools for SAP · 21 slides (PDF)](SAP-AI.pdf) covers ZMAJ, ZALVY, ZRINKO, recurring AI tasks with ZRINKA, TRALALA, shared execution architecture, deployment and operational controls.
 
 For a demo or to discuss compatibility with your SAP release, [contact me](https://vjekoslav.info/).

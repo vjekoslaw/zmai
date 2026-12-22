@@ -33,9 +33,9 @@ Investigate SAP data, ABAP source code, configuration and technical problems usi
 
 [![ZRINKO investigating the ZALVY application with ABAP source and Data Dictionary lookups](zrinko/investigation.png)](zrinko/)
 
-### [ZRINKA – Proactive monitoring](zrinka/)
+### [ZRINKA – Proactive assistant](zrinka/)
 
-Schedule recurring SAP investigations, business analyses and operational checks — not just Basis monitoring. ZRINKA can periodically review its own task plan and propose new checks for administrator approval. Review findings and notifications in the cockpit.
+Define recurring AI tasks in natural language and execute them automatically within SAP using ZRINKO's tools. Schedule business analyses, operational checks and SAP Basis monitoring, retain task-specific memory and notify users according to configured rules. ZRINKA can even review its own task plan and propose new tasks for human approval.
 
 [![ZRINKA monitoring cockpit with scheduled tasks, approval queue, task instructions and background job analysis](zrinka/cockpit.webp)](zrinka/)
 
