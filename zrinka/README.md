@@ -8,6 +8,24 @@ Schedule recurring SAP investigations and business analyses in plain language. R
 
 ![ZRINKA cockpit: monitoring plan, approval queue, task configuration and background job analysis](cockpit.webp)
 
+## A real monitoring run in a demo SAP system
+
+ZRINKA reviewed background jobs that ended during the previous 24 hours:
+
+| Finding | Result |
+| --- | ---: |
+| Job executions reviewed | 608 |
+| Finished successfully | 606 |
+| Confirmed technical interruptions | 2 |
+| Confirmed intentional cancellations | 0 |
+| Failed jobs without subsequent successful execution | 0 |
+
+SM21 showed that both jobs changed from Running to Aborted immediately after instance startup. Both later completed successfully with matching job steps and variants. The reason for the instance restart could not be established.
+
+**Finding: Issue — two confirmed technical interruptions; both jobs recovered.**
+
+Instead of merely counting failed jobs, ZRINKA checks the available evidence and whether the problem persists.
+
 ## Define the task, not the program
 
 - Write task instructions in natural language and configure the schedule, model profile and notification policy.
