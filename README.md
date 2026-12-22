@@ -2,6 +2,8 @@
 
 **From ABAP SQL to agentic AI in SAP GUI**
 
+**Practical tools. No BS whatsoever.**
+
 ZMAI brings together four ABAP tools. Write a query, explore an ALV report, investigate a custom program or schedule a check to run before the working day starts.
 
 | What do you want to do? | Start here |
