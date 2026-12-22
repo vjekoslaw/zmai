@@ -42,9 +42,22 @@ ZMAJ supports both classic Open SQL and modern ABAP SQL, including calculated co
 SELECT carrid,
        connid,
        fldate,
-       seatsmax - seatsocc AS available
+       seatsmax,
+       seatsocc,
+       seatsmax - seatsocc AS available,
+       CASE
+         WHEN seatsocc = seatsmax THEN 'FULL'
+         WHEN seatsocc = 0 THEN 'EMPTY'
+         ELSE 'AVAILABLE'
+       END AS status,
+       CAST( seatsocc AS FLTP ) /
+       CAST( seatsmax AS FLTP ) * CAST( 100 AS FLTP ) AS occupancy
   FROM sflight
+ WHERE seatsmax > 0
+ ORDER BY occupancy DESCENDING;
 ```
+
+![Modern ABAP SQL in Zmaj with calculated columns, CASE expressions and type conversions, displayed in an ALV grid](modern-abap-sql.jpg)
 
 ## Native SQL
 
