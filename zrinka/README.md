@@ -26,6 +26,28 @@ SM21 showed that both jobs changed from Running to Aborted immediately after ins
 
 Instead of merely counting failed jobs, ZRINKA checks the available evidence and whether the problem persists.
 
+## Review and extend the monitoring plan
+
+ZRINKA can run a recurring task that reviews its own monitoring plan, including active tasks and proposals awaiting approval. It identifies gaps, avoids duplicate checks and proposes new tasks with instructions, a reason and a suggested execution frequency.
+
+The administrator decides whether to approve and activate a proposal. ZRINKA does not automatically activate its own proposed tasks.
+
+## Not just SAP Basis
+
+ZRINKA is not limited to system administration. Schedule business-oriented checks on SAP data: sales volumes, order intake, interface traffic, booking statistics or other operational indicators.
+
+### Example task: Weekly inbound order volume
+
+> Count inbound IDocs of message type ORDERS received during the last completed calendar week and compare the count with the preceding completed calendar week, using the SAP system's time zone.
+>
+> Report both counts, the absolute difference and the percentage change relative to the preceding week.
+>
+> Return **Issue** if the volume has increased or decreased by more than 20%. Return **No issue** if the deviation is 20% or less. Return **Unknown** if the necessary data is unavailable or the preceding week's count is zero.
+>
+> Include the comparison periods and enough information for the responsible team to verify the result.
+
+Run this task weekly. For example, a decline from 1,000 to 750 inbound IDocs would be reported as **Issue** (−25%). These figures illustrate the task logic; they are not actual monitoring results.
+
 ## Define the task, not the program
 
 - Write task instructions in natural language and configure the schedule, model profile and notification policy.
