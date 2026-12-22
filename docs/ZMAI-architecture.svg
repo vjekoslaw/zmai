@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="590" viewBox="0 0 1540 590">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#7397ad"/>
+    </marker>
+    <style>
+      .box { fill:#f0f4f6; stroke:#c0d0dc; stroke-width:1.6; }
+      .name { font-family:Arial,sans-serif; font-size:29px; font-weight:bold; fill:#253644; text-anchor:middle; }
+      .role { font-family:Arial,sans-serif; font-size:20px; fill:#506778; text-anchor:middle; }
+      .label { font-family:Arial,sans-serif; font-size:19px; fill:#506778; text-anchor:middle; }
+      .link { fill:none; stroke:#7397ad; stroke-width:2.5; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1540" height="590" fill="#ffffff"/>
+  <rect x="12" y="12" width="1110" height="564" fill="none" stroke="#a9bfce" stroke-width="1.7"/>
+  <text x="32" y="47" font-family="Arial,sans-serif" font-weight="bold" font-size="21" fill="#244f70">SAP ABAP SYSTEM</text>
+
+  <!-- Application dependencies -->
+  <path class="link" d="M575 140 V187"/>
+  <path class="link" d="M425 241 H333"/>
+  <text class="label" x="377" y="229">SQL</text>
+  <path class="link" d="M185 287 V337"/>
+  <path class="link" d="M575 287 V337"/>
+  <path class="link" d="M952 287 V337"/>
+  <path class="link" d="M754 427 V472"/>
+  <path class="link" d="M1085 518 H1160"/>
+  <!-- Administration touches the shared AI framework, not the LLM endpoint -->
+  <path class="link" stroke-dasharray="7 6" d="M325 518 H365 V386 H417"/>
+
+  <rect class="box" x="425" y="65" width="300" height="75"/>
+  <text class="name" x="575" y="96">Zrinka</text>
+  <text class="role" x="575" y="122">Scheduled AI tasks</text>
+
+  <rect class="box" x="45" y="195" width="280" height="92"/>
+  <text class="name" x="185" y="226">Zmaj</text>
+  <text class="role" x="185" y="251">SQL &amp; ABAP workbench</text>
+  <text class="role" x="185" y="274" font-size="17">No LLM required</text>
+
+  <rect class="box" x="425" y="195" width="300" height="92"/>
+  <text class="name" x="575" y="230">Zrinko</text>
+  <text class="role" x="575" y="261">SAP investigation agent</text>
+
+  <rect class="box" x="820" y="195" width="265" height="92"/>
+  <text class="name" x="952.5" y="230">Zalvy</text>
+  <text class="role" x="952.5" y="261">ALV assistant</text>
+
+  <rect class="box" x="45" y="345" width="280" height="82"/>
+  <text class="name" x="185" y="378" font-size="25">SAP data /</text>
+  <text class="name" x="185" y="407" font-size="25">repository</text>
+
+  <rect class="box" x="425" y="345" width="660" height="82"/>
+  <text class="name" x="755" y="378">Shared AI framework</text>
+  <text class="role" x="755" y="406">Agent, controller and model profiles (part of Zalvy)</text>
+
+  <rect class="box" x="45" y="480" width="280" height="76"/>
+  <text class="name" x="185" y="510">Tralala</text>
+  <text class="role" x="185" y="537">Configuration &amp; monitoring</text>
+
+  <rect class="box" x="425" y="480" width="660" height="76"/>
+  <text class="name" x="755" y="527">HTTP transport / SM59</text>
+
+  <rect class="box" x="1168" y="445" width="360" height="112"/>
+  <text class="name" x="1348" y="481" font-size="26">Configured LLM</text>
+  <text class="name" x="1348" y="511" font-size="26">endpoint</text>
+  <text class="role" x="1348" y="542">OpenAI / OpenRouter / Ollama</text>
+</svg>

@@ -45,6 +45,8 @@ ZMAJ and ZALVY can run independently. ZRINKO uses both; ZRINKA ships in the ZRIN
 
 For AI-enabled tools, configure OpenAI, OpenRouter or a compatible model on your own Ollama server.
 
+[![ZMAI architecture: Zrinka schedules Zrinko investigations; Zrinko uses Zmaj for SQL; Zrinko and Zalvy share an AI framework with Tralala monitoring and connect to a configured LLM through HTTP / SM59](docs/ZMAI-architecture.png)](docs/)
+
 [Architecture, data flow and access controls](docs/) · [AI integration slides (PDF)](docs/SAP-AI.pdf)
 
 ## Access and demos

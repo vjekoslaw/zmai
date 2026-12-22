@@ -11,6 +11,14 @@ The tools run in classic ABAP and SAP GUI. The model endpoint is configured sepa
 | [ZRINKO](../zrinko/) | Interactive investigation using SAP tools | ZMAJ and ZALVY |
 | [ZRINKA](../zrinka/) | Task scheduling, execution history and notifications | Included in ZRINKO |
 
+## Shared execution architecture
+
+Application logic and tool execution reside in SAP. SAP initiates communication with the configured model endpoint; no inbound access to SAP is required.
+
+![ZMAI architecture: Zrinka schedules Zrinko investigations; Zrinko uses Zmaj for SQL; Zrinko and Zalvy share an AI framework with Tralala monitoring and connect to a configured LLM through HTTP / SM59](ZMAI-architecture.png)
+
+[Vector diagram (SVG)](ZMAI-architecture.svg)
+
 ## What happens when you ask a question?
 
 1. SAP prepares the question, relevant context and available tool descriptions.
