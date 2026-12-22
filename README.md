@@ -1,6 +1,6 @@
 # ZMAI 🐉
 
-**From Open SQL to agentic AI in SAP GUI**
+**From ABAP SQL to agentic AI in SAP GUI**
 
 ZMAI brings together four ABAP tools. Write a query, explore an ALV report, investigate a custom program or schedule a check to run before the working day starts.
 
@@ -29,7 +29,7 @@ Each tool has its own entry point. ZMAJ runs without an LLM. ZALVY can run indep
 
 ABAP runs the tools in SAP. The configured model receives the question, selected context and tool results. Choose OpenAI, OpenRouter or a compatible model on your own Ollama server.
 
-[Architecture, data flow and access controls](docs/) · [AI integration slides (PDF)](docs/SAP-AI.pdf) · [Classic ZMAJ walkthrough (PDF)](docs/ZMAJ.pdf)
+[Architecture, data flow and access controls](docs/) · [AI integration slides (PDF)](docs/SAP-AI.pdf) · [ZMAJ – The SQL Workbench for SAP (PDF)](docs/ZMAJ.pdf)
 
 ## Access and demos
 
