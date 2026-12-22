@@ -1,38 +1,48 @@
 # ZMAI 🐉
 
-**From ABAP SQL to agentic AI in SAP GUI**
+**SQL, ABAP and AI tools for SAP GUI.**
 
 **Practical tools. No BS whatsoever.**
 
-ZMAI brings together four ABAP tools. Write a query, explore an ALV report, investigate a custom program or schedule a check to run before the working day starts.
+## ZMAJ – The SQL Workbench for SAP
 
-| What do you want to do? | Start here |
-| --- | --- |
-| “I need this query as a report that Finance can run every month.” | [**ZMAJ** · SQL and ABAP workbench](zmaj/) |
-| “Group the rows by flight date and subtotal the bookings.” | [**ZALVY** · AI assistant for ALV](zalvy/) |
-| “Which custom programs populate this field?” | [**ZRINKO** · SAP investigation](zrinko/) |
-| “Check last night’s jobs and tell me which failures need attention.” | [**ZRINKA** · Scheduled monitoring](zrinka/) |
+An interactive SQL and ABAP workbench running directly within SAP. Designed for developers, consultants and technical power users. No AI service or language model required.
 
-## See the result in the grid
+- Classic Open SQL, modern ABAP SQL and Native SQL
+- Execute multiple SQL statements with separate ALV result grids
+- Statement history, Field Chooser and WHERE Condition Builder
+- Authorized data maintenance and INSERT script generation
+- Interactive ABAP execution, including background processing
+- Generate standard ABAP reports directly from SQL queries
 
-> Group by flight date and sum booking total. Update grid.
+[![ZMAJ SQL editor with ALV results, statement history and the Data Dictionary field chooser](zmaj/workbench.jpg)](zmaj/)
 
-ZALVY sorts the flights and inserts a subtotal for each date. The yellow rows are part of the SAP grid. You can inspect the individual flights or undo the layout change.
+[**Explore ZMAJ**](zmaj/) · [Product overview (PDF)](docs/ZMAJ.pdf)
 
-[![ZALVY shows the request alongside an ALV grid with yellow subtotal rows for each flight date](zalvy/subtotals.jpg)](zalvy/)
+## AI tools
 
-## From a one-off query to a daily check
+### [ZALVY – AI assistant for ALV](zalvy/)
 
-Suppose a support team wants to know why bookings dropped. **ZMAJ** lets a developer join flight and booking data. **ZALVY** helps a report user compare occupancy by date. **ZRINKO** can inspect the ABAP that supplies the figures. Once the team knows what to watch, **ZRINKA** can repeat the check on a schedule.
+Analyze existing ALV data using natural language. Sort, filter, group, calculate totals and change the grid layout interactively.
 
-Each tool has its own entry point. ZMAJ runs without an LLM. ZALVY can run independently. ZRINKO uses both, and ZRINKA ships in the ZRINKO package.
+[![ZALVY assistant alongside an ALV grid with subtotals by flight date](zalvy/subtotals.jpg)](zalvy/)
+
+### [ZRINKO – SAP technical consultant](zrinko/)
+
+Investigate SAP data, ABAP source code, configuration and technical problems using an AI agent with SAP tools.
+
+### [ZRINKA – Proactive monitoring](zrinka/)
+
+Schedule recurring investigations, monitor SAP systems and review results and notifications.
 
 ## Technical overview
 
-ABAP runs the tools in SAP. The configured model receives the question, selected context and tool results. Choose OpenAI, OpenRouter or a compatible model on your own Ollama server.
+ZMAJ and ZALVY can run independently. ZRINKO uses both; ZRINKA ships in the ZRINKO package.
 
-[Architecture, data flow and access controls](docs/) · [AI integration slides (PDF)](docs/SAP-AI.pdf) · [ZMAJ – The SQL Workbench for SAP (PDF)](docs/ZMAJ.pdf)
+For AI-enabled tools, configure OpenAI, OpenRouter or a compatible model on your own Ollama server.
+
+[Architecture, data flow and access controls](docs/) · [AI integration slides (PDF)](docs/SAP-AI.pdf)
 
 ## Access and demos
 
-This public catalogue contains product guides, screenshots and presentations. The ABAP source repositories are private. For a walkthrough or evaluation, [contact me](https://vjekoslav.info/) with the product you want to try and the SAP task you have in mind.
+This public catalogue contains product guides, screenshots and presentations. The ABAP source repositories are private. For a walkthrough or evaluation, [contact me](https://vjekoslav.info/).
