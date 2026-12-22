@@ -35,7 +35,9 @@ Investigate SAP data, ABAP source code, configuration and technical problems usi
 
 ### [ZRINKA – Proactive monitoring](zrinka/)
 
-Schedule recurring investigations, monitor SAP systems and review results and notifications.
+Schedule recurring SAP investigations and business analyses. Review findings, task proposals and notifications in the cockpit.
+
+[![ZRINKA monitoring cockpit with scheduled tasks, approval queue, task instructions and background job analysis](zrinka/cockpit.webp)](zrinka/)
 
 ## Technical overview
 
